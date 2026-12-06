@@ -1,6 +1,106 @@
-# Lunaris 3.13 Changelog — Android 16
+# Lunaris 3.14 Changelog - December 2026
 
-**With November 2026 Security Patch [13/11]**
+**With December 2026 Security Patch [07/12]**
+
+## [07/12] - With Android 17 QPR2 changes merge
+
+- Merge Many Android 17 QPR2 optimizations and improvements
+- Merge December patch changes
+- Add optional Quick Settings pages for Modular split QS
+- Add optional ColorOS Arc Flashlight panel to Modular QS
+- Add ColorOS like spring entrance and elastic overscroll to Modular QS
+- Add ColorOS spring text magnifier
+- Add ColorOS glow ring as default UDFPS icon
+- Add ColorOS like glow ring intro and press water ripple
+- Add ColorOS and HyperOS weather icon packs
+- Add ColorOS dissolve home screen icons of uninstalled apps
+- Add ColorOS like ungroup action to folder long-press menu
+- Add ColorOS like Bluetooth device extra info widgets
+- Add ColorOS like page preview strip to home screen edit mode
+- Add app animation speed option
+- Introduce lockscreen app shortcuts with ColorOS icons
+- Make weather condition optional for custom clocks
+- Add liquid island heads-up notifications
+- Add bundle package app install support
+- Allow unlimited scrollable controls in Modular QS
+- Add center-reveal active color animation to Modular QS tiles
+- Fix black screen flash on screen-off and AOD fingerprint unlock
+- Introduce directional based blur edge rim
+- Optimize Modular QS animations
+- Add new Volte and VoWiFi icons
+- Add per-app Play Store detach support
+- Allow change volume panel vertical position
+- Refine background apps compression scheduling 
+- Add ARGB alpha support and tile background gradients to Modular QS
+- Introduce Adaptive Playback
+- Support fingerprint-only ambient display on lift
+- Add stacked compact mode in lunaris bar
+- Save and import complete lock screens as presets
+- Improve and fix two-row header 
+- Add reboot to bootloader to the grid power menu
+- Add Masked clock/image fill support in clockmaker
+- Switch to OneUI media card style for Dynamic Bar
+- Add main home page only option for home clock
+- Hide lockscreen notifications when dynamic bar notification option on
+- Anchor lockscreen media card with bottom-aligned notifications
+- Add customizable rims to Modular QS and notification shade
+- Optimize QS expansion and media playback overhead
+- Separate Modular QS and lock screen carrier labels
+- Improve Dynamic Bar animations
+- Extend RenderThread animation engine and offload coverage
+- Exclude lockscreen media controls from dt2s
+- Extend volume stream steps to ring and notifications
+- Add powermenu tile
+- Redesign lock screen switcher as a carousel
+- Drop ColorOS launcher animation due to qpr2 merge conflict
+- Add NothingOS dotted symbol and monochrome emoji folder covers
+- Crop idle home clock surface to the clock bounds 
+- Add lyrics extra info widgets
+- Add Tidal and Vivi fallback sources for motion art
+- Add opt-in Vulkan composition with OpenGL fallback
+- Add option to delete APK after installing
+- Add custom dock icon count option
+- Doze custom brightness config
+- Improve RenderThread frame pacing and shader cache limits
+- Keep default clock digit spacing with seconds enabled
+- Sync legacy QS play/pause and seekbar with playback state
+- Reduce production log spam and harden 5G policy updates
+- Fix edge go launcher search with Gboard
+- Harden service lifecycle, tracking accuracy, and concurrency of powerinsight
+- Rework PowerInsight ui
+- Honor power menu settings in Compose layouts
+- Render enlarged desktop icons at full resolution
+- Rework GameSpace panel
+- Improve NowPlaying lyrics
+- Check callers of the sandbox binder methods
+- Add Quick Alarm / Reminder widget
+- Allow lock Sandbox app
+- Improve and optimize home clock transition animation
+- Fix heads-up blur during inline replies
+- Update Powerinsight icons 
+- Keep the custom AOD clock visible through fingerprint unlock
+- Upgrade widget stacking with One UI features
+- Fix QuickSpace OOS clock memory leaks and layout re-inflation
+- Use sdk blur for expanded folders
+- Reduce smartspace Bluetooth, calendar, and card rendering work
+- Smoother swipes between Modular QS and notifications
+- Auto-hide widget stack page indicator dots when idle
+- Smooth wallpaper zoom and default app animations
+- Sync the large dynamic clock with the main in clockmaker
+- Use AOSP Files for image selection in clockmaker
+- Add custom color and gradient pickers for wallpapers
+- Fix GMS setup wizard crashes
+- Add wifi/data/bt, photo picker etc widgets in launcher 
+- Use closest refresh rate for per fps durations
+- Update Google G logo to new gradient design
+- Keep expensive rendering across blur cache hits except for launcher
+- Show only app icon when LMO window is minimized
+- Eliminate Modular QS recompositions on initial pulldown
+- Apply display size on freeform resize
+- Add Google account avatar option to Compose homepage
+- Improve foreground contour blending and snow wallpaper tint scaling
+- Fixup dialog blur related crashes in system
+- Some other fixes and improvements
 
 ## [26/11] - With more android 17 backports
 
