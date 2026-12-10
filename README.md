@@ -2,6 +2,39 @@
 
 **With December 2026 Security Patch [07/12]**
 
+## [11/12] - HotFix Update
+- Remove Duck RKP provisioning
+- Remove Wallpaper Glymps
+- Add ringer slider, CPU and RAM extra info widgets
+- Update to ColorOS VoLTE, VoNR, Vo5G, and VoWiFi status bar icons
+- Show the full-color OmniJaws icon in 1×1 Modular QS tiles
+- Add small clock layout for independent extra info widgets
+- Optimize Modular QS rendering, state flow, and edge cases
+- Align Expressive slider border with QS slider tracks
+- Add 8 new screen-off animation
+- Fix QS disappearing after switching split QS pages
+- Add 8 new dt2s animation
+- Fix boot hash, patch levels and ID attestation
+- Fix QS crash on detached grid placement during scene snap
+- Respect divisor and power profile capacity in framework fallbacks in PowerInsight
+- Move biometric prompt indicator above fingerprint icon
+- Thicken fingerprint press water ripple ring
+- Remove unused wallpaper effects, dormant kinds, and dead resources
+- Add a large and small clock preview switch to Customise
+- Add Edit all mode with focused slider adjustments to the clock maker
+- Add fullscreen drag and resize editor for the home clock
+- Add Web Shuffle wallpapers and timed shuffle intervals
+- Save depth wallpaper subjects with each lock screen preset
+- Add AOD and sample notifications preview modes to Customise
+- Trim home clock unlock playback checks
+- Make idle blurred app drawer search bar translucent
+- Add reset options on depth sliders
+- Avoid double-drawing translucent icons during app close animation
+- Handle pending lock during screen-off peek
+- Keep the folder preview blur path stable between draws
+- Restore stock qs tile squish during shade expansion
+- Prefer contact names over CNAP on dialer recent and caller ui
+
 ## [07/12] - With Android 17 QPR2 changes merge
 
 - Merge Many Android 17 QPR2 optimizations and improvements
